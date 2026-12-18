@@ -1,0 +1,11 @@
+# never publish secrets or private config
+*.key
+*.pem
+*.crt
+kubeconfig*
+*.kubeconfig
+.env
+*.env
+secrets/
+*secret*.yaml
+BEFORE-YOU-PUSH.md
