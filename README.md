@@ -2,7 +2,7 @@
 
 My self-built and self-run lab for learning cloud-native infrastructure. It is a two-node Kubernetes cluster on Proxmox VE with a highly available API, ingress, shared storage and central logins with Keycloak. Everything here is planned, built, broken and fixed by me.
 
-**Certifications:** LPIC-1 ✅ · CKA (in preparation) · Terraform Associate (in preparation)
+**Certifications:** LPIC-1 ✅  Terraform Associate (in preparation)
 
 **Next:** higher diploma (HF) in *Cloud-native, DevOps and Containers*, starting February 2027
 
